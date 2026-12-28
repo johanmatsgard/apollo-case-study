@@ -2,9 +2,9 @@
 
 Elvy's AI marketing crew, one of the tools I build for our team. The code is private, so this is a write-up of what it does and how it's put together.
 
-<img width="1568" height="776" alt="Apollo running on demo data" src="https://github.com/user-attachments/assets/f8452f52-da74-4143-9742-dcc3b81e4df1" />
+<img src="assets/apollo-week.webp" alt="A week planned in Apollo, with invented tasks" width="100%">
 
-<sub>Recorded on a demo brand with invented data. None of the figures are real.</sub>
+<sub>A week planned in Apollo. The tasks are invented.</sub>
 
 ## Background
 

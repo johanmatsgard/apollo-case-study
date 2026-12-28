@@ -44,7 +44,7 @@ A log keeps the decisions, and who made them.
 
 ## How I build Apollo
 
-With Claude Code. I decide what to build, and AI agents write most of the code. Every change is tested automatically, and the ones that carry risk wait for my yes.
+With Claude Code. I decide what to build, and AI agents write most of the code. Every change is tested. Nothing ships before I have checked it.
 
 ## What comes next
 
